@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>每日雷姆桌宠</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="stage" id="stage">
+      <section class="todo-popover" id="todoPopover" aria-label="今日待办">
+        <div class="popover-head">
+          <span>今日待办</span>
+          <button class="icon-button" id="addFromPopover" type="button" title="编辑待办" aria-label="编辑待办">＋</button>
+        </div>
+        <ul class="todo-list compact" id="hoverTodoList"></ul>
+      </section>
+
+      <button class="close-button" id="closeButton" type="button" title="退出" aria-label="退出">×</button>
+
+      <button class="pet" id="petButton" type="button" aria-label="打开今日待办设置">
+        <span class="mood-bubble" id="moodBubble">今天也要加油</span>
+        <img src="assets/rem-toppng-cute-cutout.png" alt="雷姆桌宠" class="pet-image" draggable="false">
+        <span class="sparkles" aria-hidden="true">
+          <i></i><i></i><i></i><i></i>
+        </span>
+      </button>
+    </main>
+
+    <dialog class="task-dialog" id="taskDialog" aria-labelledby="dialogTitle">
+      <form method="dialog" class="dialog-card" id="taskForm">
+        <div class="dialog-titlebar">
+          <div>
+            <h1 id="dialogTitle">今日待办</h1>
+            <p id="taskSummary">把今天交给雷姆保管。</p>
+          </div>
+          <button class="icon-button" value="cancel" type="submit" aria-label="关闭">×</button>
+        </div>
+
+        <label class="task-input-row" for="taskInput">
+          <input id="taskInput" type="text" maxlength="48" placeholder="添加一件今天要完成的事">
+          <button class="primary-button" id="addTaskButton" type="button">添加</button>
+        </label>
+
+        <ul class="todo-list editor" id="editorTodoList"></ul>
+
+        <div class="dialog-actions">
+          <button class="ghost-button" id="clearDoneButton" type="button">清除已完成</button>
+          <button class="primary-button" value="default" type="submit">完成</button>
+        </div>
+      </form>
+    </dialog>
+
+    <script src="renderer.js"></script>
+  </body>
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "daily-rem-pet",
+  "version": "0.1.0",
+  "description": "A macOS desktop pet for daily todos.",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "package:mac": "electron-packager . 每日雷姆桌宠 --platform=darwin --arch=arm64 --out=dist --overwrite --ignore='^/\\\\.git' --ignore='^/\\\\.npm-cache' --ignore='^/dist'"
+  },
+  "keywords": [
+    "electron",
+    "desktop-pet",
+    "todo"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "@electron/packager": "^20.0.1",
+    "electron": "40.10.2"
+  }
+}
